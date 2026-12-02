@@ -33,8 +33,10 @@ h1{font-size:clamp(56px,9vw,104px);font-weight:800;letter-spacing:-.035em;line-h
 @media (prefers-reduced-motion: reduce){.wire::before{animation:none}}
 .tagline{font-size:clamp(19px,2.3vw,24px);color:#3a4150;margin:0;line-height:1.35}
 .authors{display:flex;flex-wrap:wrap;gap:4px 20px;margin:18px 0 0;font-size:17px;font-weight:500;color:var(--ink);max-width:960px}
-.authors sup{color:var(--trip);font-weight:700;margin-left:1px;line-height:0}
-.equal{margin:6px 0 0;font-size:13.5px;color:var(--ink-2)}
+.authors sup{color:var(--ink-2);font-weight:700;margin-left:1px;line-height:0}
+.affil{display:flex;flex-wrap:wrap;gap:2px 22px;margin:8px 0 0;font-size:15px;color:var(--ink-2)}
+.affil sup{color:var(--ink-2);margin-right:2px}
+.equal{margin:4px 0 0;font-size:13.5px;color:var(--ink-2)}
 .equal sup{color:var(--trip);font-weight:700}
 .btns{margin-top:22px;display:flex;gap:10px;flex-wrap:wrap}
 .btn{display:inline-flex;align-items:center;gap:8px;padding:9px 16px;border-radius:8px;font-weight:600;font-size:14.5px;border:1px solid var(--line);background:#fff;color:var(--ink);text-decoration:none}
